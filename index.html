@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Foundation Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header id="home">
+    <h1>Welcome to my HTML foundation website</h1>
+    <p>Where I write every challenge from scratch.</p>
+
+    <nav aria-label="Main navigation">
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section id="about">
+        
+        <h2>Frontend Development</h2>
+        <p>Frontend development is the building of the part of an application that users can interact with.</p>
+        <p>Here is a list of things frontend developers should learn:</p>
+
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+
+    </section>
+
+
+<section id="projects">
+    <h2>Featured products</h2>
+    <p>Browse our selection of everyday tech essentials.</p>
+
+    <div class="product-grid">
+        <article class="product featured">
+            <img
+                src="images/modern-laptop.png"
+                alt="Laptop on a desk"
+                loading="lazy"
+            >
+
+
+            <h3>Laptop</h3>
+            <p class="price">N 100,000.00</p>
+            <button type="button">View laptop</button>
+        </article>
+
+
+
+        <article class="product">
+            <img
+                src="images/computer-keyboard.avif"
+                alt="Computer keyboard"
+                loading="lazy"
+            >
+            <h3>Keyboard</h3>
+            <p class="price">N 79,000.00</p>
+            <button type="button">View keyboard</button>
+
+        </article>
+
+
+
+
+        <article class="product">
+            <img
+                src="images/black-mouse.png"
+                alt="Computer mouse"
+                loading="lazy"
+            >
+            <h3>Mouse</h3>
+            <p class="price">N 9,000.00</p>
+            <button type="button" disabled>Currently unavailable</button>
+        </article>
+    </div>
+
+</section>
+
+
+
+    <section id="contact">
+    <h2>Contact Me</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Send me a message</legend>
+            <div>
+                <label for="full-name">Name:</label>
+                <input type="text" id="full-name" name="name" required>
+            </div>
+
+            <div>
+                <label for="email-address">Email: </label>
+                <input type="email" id="email-address" name="email" required>
+            </div>
+
+            <div>
+                <label for="phone-number">Phone:</label>
+                <input type="tel" name="phone" id="phone-number">
+            </div>
+
+            <div>
+                <label for="subject">Subject:</label>
+                <input type="text" name="subject" id="subject" required>
+            </div>
+
+            <div>
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+
+            
+        </fieldset>
+    </form>
+
+</section>
+    
+</main>
+
+
+<footer>
+    <p>&copy; 2026 Chuks Website</p>
+    
+</footer>
+
+</body>
+</html>
